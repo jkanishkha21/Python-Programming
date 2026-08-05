@@ -32,6 +32,6 @@ A simple Python program that stores employee names and departments using diction
 - Function-based Programs
 - Dictionary-based Programs
 
-## Goal
+# Goal
 
 To strengthen my Python programming fundamentals and improve my problem-solving skills through hands-on practice.
